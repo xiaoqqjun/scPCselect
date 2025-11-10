@@ -1,0 +1,28 @@
+Package: scPCselect
+Type: Package
+Title: Intelligent Principal Component Selection for Single-Cell
+        Analysis
+Version: 0.1.0
+Authors@R: 
+    person("xiaoqqjun", 
+           email = "xiaoqqjun@sina.com", 
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-1813-1669"))
+Description: Provides intelligent methods for selecting optimal number of 
+    principal components in single-cell RNA-seq analysis. Includes automatic
+    variance threshold calculation, marginal gain analysis, and comprehensive
+    visualization tools to help researchers make informed decisions about PC
+    selection for downstream analyses.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.1
+Depends: R (>= 4.0.0)
+Imports: ggplot2 (>= 3.3.0), patchwork (>= 1.1.0), Seurat (>= 4.0.0)
+Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
+VignetteBuilder: knitr
+URL: https://github.com/xiaoqqjun/scPCselect
+BugReports: https://github.com/xiaoqqjun/scPCselect/issues
+NeedsCompilation: no
+Packaged: 2025-11-10 03:22:50 UTC; Administrator
+Author: xiaoqqjun [aut, cre] (<https://orcid.org/0000-0003-1813-1669>)
+Maintainer: xiaoqqjun <xiaoqqjun@sina.com>
